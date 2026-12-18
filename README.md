@@ -146,3 +146,7 @@ The theme's `#contact` section reserves space for a booking plugin embed. To int
 ---
 
 *Built for Natural Dentistry. All rights reserved.*
+
+## Requesting changes
+
+This repository does not accept pull requests. Any change, fix or improvement must be requested through an issue: [Open an issue](https://github.com/vgarcias/natural-dentistry/issues/new).
